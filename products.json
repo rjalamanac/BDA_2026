@@ -1,0 +1,477 @@
+[
+   {
+      "id": "c2cfcb3e-09c9-44ea-916c-3537aca71228",
+      "nombre": "become",
+      "precio": 399.6639319409311
+   },
+   {
+      "id": "b92b0a28-117e-4b71-8f86-6997c9de4637",
+      "nombre": "he",
+      "precio": 223.07843193306675
+   },
+   {
+      "id": "76c4e27c-cc52-4007-be81-6a0e41d16e21",
+      "nombre": "significant",
+      "precio": 729.2070821492057
+   },
+   {
+      "id": "5ad58adf-c53b-4115-89cf-0f3f21517400",
+      "nombre": "south",
+      "precio": 247.85793791315726
+   },
+   {
+      "id": "3200c60e-ff56-4f6d-a96f-42dcc6ea097c",
+      "nombre": "blue",
+      "precio": 106.63364003353892
+   },
+   {
+      "id": "34b06287-4136-4fbf-a9f3-faf2a8da17ca",
+      "nombre": "economic",
+      "precio": 310.8653591767764
+   },
+   {
+      "id": "b6fc1b33-127c-4936-b1e3-bf86c1eaa4c0",
+      "nombre": "popular",
+      "precio": 514.4389282480054
+   },
+   {
+      "id": "efc184c6-8ecb-4e85-b84b-33252724914c",
+      "nombre": "kid",
+      "precio": 88.44996837259167
+   },
+   {
+      "id": "a6721b65-02a2-4ce6-ba4a-aa9c0a63fcb9",
+      "nombre": "degree",
+      "precio": 876.5949766380909
+   },
+   {
+      "id": "eff78577-4ef1-48b3-8539-296794ec544b",
+      "nombre": "front",
+      "precio": 980.5393990868067
+   },
+   {
+      "id": "af48297c-4244-4c82-8aba-a076ccc7c96c",
+      "nombre": "letter",
+      "precio": 991.7872389542421
+   },
+   {
+      "id": "0ab85840-6516-4ded-8f47-188d4335c3c3",
+      "nombre": "people",
+      "precio": 807.7334986057836
+   },
+   {
+      "id": "befd6c46-b2a3-4b0f-ac99-45b4ef00aca6",
+      "nombre": "gas",
+      "precio": 471.53435902181417
+   },
+   {
+      "id": "a38b782a-1e60-4dc5-83bf-cc7c52b82ee2",
+      "nombre": "left",
+      "precio": 535.8381331076149
+   },
+   {
+      "id": "e709e489-8bd7-494d-8e7d-31a9ad964849",
+      "nombre": "summer",
+      "precio": 939.6719235512262
+   },
+   {
+      "id": "939a897f-87e4-47be-a7d0-69b55c0be2dc",
+      "nombre": "plan",
+      "precio": 242.07193405702964
+   },
+   {
+      "id": "cc1e7a95-7f53-4d08-8509-be64815c8535",
+      "nombre": "instead",
+      "precio": 107.63470897747507
+   },
+   {
+      "id": "095442d5-14bb-40b0-a46d-1c7d97908f47",
+      "nombre": "beat",
+      "precio": 888.7509360796281
+   },
+   {
+      "id": "2f5d8719-12d2-4770-af98-a1d39c3ea5f2",
+      "nombre": "last",
+      "precio": 372.8614006393071
+   },
+   {
+      "id": "325b5ef2-9357-424e-9870-672c22a53328",
+      "nombre": "become",
+      "precio": 856.6764358550513
+   },
+   {
+      "id": "9fb8a4bd-01b5-4a62-b268-e7e9d9192807",
+      "nombre": "present",
+      "precio": 820.1776524822063
+   },
+   {
+      "id": "04266f1e-1380-49a4-960e-6ee381009343",
+      "nombre": "experience",
+      "precio": 908.5864737961705
+   },
+   {
+      "id": "02df1a34-2f09-47da-a2c0-c6d59f3e621f",
+      "nombre": "general",
+      "precio": 318.5908041621227
+   },
+   {
+      "id": "466bb1f3-5de2-4305-b0fd-8be97c97fd85",
+      "nombre": "dream",
+      "precio": 375.3586710806335
+   },
+   {
+      "id": "243172c2-2089-4bb8-832f-c46c38392b90",
+      "nombre": "rate",
+      "precio": 897.1116077722551
+   },
+   {
+      "id": "a82d5e12-9dd1-49c2-9034-24c7a1f04ebb",
+      "nombre": "sing",
+      "precio": 617.4397673075547
+   },
+   {
+      "id": "7900d280-1183-4f2f-a72c-ae4aa0fda730",
+      "nombre": "happy",
+      "precio": 319.4610907019858
+   },
+   {
+      "id": "4958d73f-ffc5-4c66-aad6-b841c9c5a823",
+      "nombre": "inside",
+      "precio": 665.1466943387045
+   },
+   {
+      "id": "99dd720b-a24e-4ae5-b928-7c1a2b4b5aa7",
+      "nombre": "but",
+      "precio": 275.31147135490187
+   },
+   {
+      "id": "2b484069-e7b9-48b2-b9c4-4d5c3b042eb5",
+      "nombre": "anything",
+      "precio": 805.761355885588
+   },
+   {
+      "id": "5cc4eeb8-0223-4833-8e77-ba21b52a5d49",
+      "nombre": "security",
+      "precio": 278.7522851080025
+   },
+   {
+      "id": "d6edb49e-bdf8-40c8-9be6-fa14b8bee669",
+      "nombre": "establish",
+      "precio": 848.8961185659585
+   },
+   {
+      "id": "9e0a15f0-acb3-417a-8c5a-abe54fa071c5",
+      "nombre": "beat",
+      "precio": 357.9362935368535
+   },
+   {
+      "id": "a44cbeab-f62c-433c-a948-1338a399f131",
+      "nombre": "most",
+      "precio": 671.495090034838
+   },
+   {
+      "id": "1399d159-36ef-48af-9371-ced68d4b55a6",
+      "nombre": "reveal",
+      "precio": 621.2119467338672
+   },
+   {
+      "id": "8b0ef481-26d2-45db-9c8a-bb5924e9b660",
+      "nombre": "side",
+      "precio": 904.4396321061328
+   },
+   {
+      "id": "cfc80d97-2dc2-48d9-92be-b1f429f6d828",
+      "nombre": "material",
+      "precio": 621.1911350542711
+   },
+   {
+      "id": "4826fc01-c9f5-497a-9c83-a8c0db19abd2",
+      "nombre": "country",
+      "precio": 27.060830011432337
+   },
+   {
+      "id": "20581d25-5ed9-4928-9c7e-e89b68d855be",
+      "nombre": "state",
+      "precio": 366.7570964259652
+   },
+   {
+      "id": "a3322148-92e6-485f-a687-de1c6e52cb4e",
+      "nombre": "various",
+      "precio": 304.0504147605944
+   },
+   {
+      "id": "9905f82d-bb56-4dd8-b8e5-722ea5a62194",
+      "nombre": "or",
+      "precio": 644.4934729122089
+   },
+   {
+      "id": "a285624f-8475-4eb9-a943-4b6adb76f874",
+      "nombre": "drive",
+      "precio": 43.838052191199736
+   },
+   {
+      "id": "59b0f438-150f-482b-ab09-b2c0ef42b1de",
+      "nombre": "leave",
+      "precio": 311.8593934131141
+   },
+   {
+      "id": "eaf30d2b-0cc7-410d-9b81-a9373c54162e",
+      "nombre": "surface",
+      "precio": 936.0394531811851
+   },
+   {
+      "id": "f00f0f55-1bbd-43e1-891a-ca9b23e4559d",
+      "nombre": "and",
+      "precio": 205.46820240434272
+   },
+   {
+      "id": "562b2a08-aa02-454e-abda-8bd7169c6655",
+      "nombre": "next",
+      "precio": 668.8175699475527
+   },
+   {
+      "id": "31a0c00e-f14b-41d3-b8f4-8149426d07fc",
+      "nombre": "education",
+      "precio": 717.0017679263937
+   },
+   {
+      "id": "dd4c37aa-b1f9-4e6c-953c-d823e35cfa15",
+      "nombre": "describe",
+      "precio": 23.8010025860399
+   },
+   {
+      "id": "044a8b30-c0d1-4dae-997a-8201c0499f2b",
+      "nombre": "defense",
+      "precio": 421.3589843602759
+   },
+   {
+      "id": "66213c74-0bd5-49d2-8d4d-b4040bf7b1d1",
+      "nombre": "team",
+      "precio": 884.9020849504552
+   },
+   {
+      "id": "f03a25f0-7065-4635-a1e1-ad0ceaebe34d",
+      "nombre": "sister",
+      "precio": 909.497297212158
+   },
+   {
+      "id": "076cf3d9-4281-4edb-9150-5e14efe92ee2",
+      "nombre": "have",
+      "precio": 925.4380890432747
+   },
+   {
+      "id": "b392ba41-7927-4a2b-922b-bf4a95c6b64f",
+      "nombre": "either",
+      "precio": 654.0187764092872
+   },
+   {
+      "id": "625d29dd-9194-4e68-b680-9452b5513d23",
+      "nombre": "environment",
+      "precio": 818.1748910517401
+   },
+   {
+      "id": "4e5e67e3-3535-417b-a75c-a83f7c17241e",
+      "nombre": "culture",
+      "precio": 405.5448434712865
+   },
+   {
+      "id": "10b2bbf3-91e4-41e2-a99b-16d9b015c11c",
+      "nombre": "stay",
+      "precio": 980.4500403172475
+   },
+   {
+      "id": "8d77a471-189b-4a23-9401-2ee0b55036ef",
+      "nombre": "material",
+      "precio": 200.81670439068543
+   },
+   {
+      "id": "73795e36-8cd2-4540-b2bd-ef16a0e2935b",
+      "nombre": "property",
+      "precio": 305.2238432777027
+   },
+   {
+      "id": "1622e5df-b56b-4261-924d-6a5511846024",
+      "nombre": "pass",
+      "precio": 693.3453574556751
+   },
+   {
+      "id": "a4ec68f3-82ac-4553-b886-5e961292aa94",
+      "nombre": "person",
+      "precio": 595.9599013034288
+   },
+   {
+      "id": "23b5d1df-c617-4447-9398-63ef4234861d",
+      "nombre": "watch",
+      "precio": 151.47975349141208
+   },
+   {
+      "id": "929861fb-42e2-4c63-b996-75ea8f561484",
+      "nombre": "several",
+      "precio": 737.5484905341797
+   },
+   {
+      "id": "99720c99-ed17-4617-a116-80e62d00f62e",
+      "nombre": "certainly",
+      "precio": 872.7880067375703
+   },
+   {
+      "id": "aa22d1ca-ba72-44a9-8b29-6cfa9c7f8b4c",
+      "nombre": "involve",
+      "precio": 499.3838133490982
+   },
+   {
+      "id": "7dcc5bde-1c81-473d-8885-e14c6adea577",
+      "nombre": "relationship",
+      "precio": 501.03831516304797
+   },
+   {
+      "id": "848f1eab-ebcf-45e0-81ac-b9079ceade91",
+      "nombre": "American",
+      "precio": 812.0633212011754
+   },
+   {
+      "id": "38e1a6ec-631d-4618-863d-f3ea5f62e866",
+      "nombre": "concern",
+      "precio": 86.07677221916799
+   },
+   {
+      "id": "1f3338bc-9f87-4850-b8eb-944ea4ab1e73",
+      "nombre": "play",
+      "precio": 852.8261917367694
+   },
+   {
+      "id": "0a58958f-9f26-4395-b0a8-aae83e4c8e1e",
+      "nombre": "performance",
+      "precio": 326.0433474257716
+   },
+   {
+      "id": "8b5130a1-e706-4baa-a987-1fb7dbfeb82e",
+      "nombre": "development",
+      "precio": 48.019492036052604
+   },
+   {
+      "id": "5ccd6c8e-fa8d-4878-8ae6-1d7634b6e5e4",
+      "nombre": "society",
+      "precio": 407.00055260683433
+   },
+   {
+      "id": "20daed97-9bd7-40e0-9534-32b22d88f08e",
+      "nombre": "skin",
+      "precio": 835.2001767789349
+   },
+   {
+      "id": "c142aa5f-084e-41ed-926c-47c85b71acfe",
+      "nombre": "front",
+      "precio": 933.4027900537046
+   },
+   {
+      "id": "7f6471ba-6508-4d1e-b39e-9ef1d4b9ebe4",
+      "nombre": "eye",
+      "precio": 857.1937489926781
+   },
+   {
+      "id": "59d5ab29-4acf-40af-8ee0-cb5c2492b7d7",
+      "nombre": "majority",
+      "precio": 581.7094292963976
+   },
+   {
+      "id": "b68cdc1d-b09e-49bc-a2c0-b32af5e5c24b",
+      "nombre": "education",
+      "precio": 250.71939834930333
+   },
+   {
+      "id": "1f366192-8e7c-476a-9419-fb64f192c01d",
+      "nombre": "economy",
+      "precio": 802.8105790552129
+   },
+   {
+      "id": "a13ece09-e594-4b5c-a678-c64a246b6737",
+      "nombre": "expert",
+      "precio": 489.6526628539162
+   },
+   {
+      "id": "51a84f87-a26f-438a-8919-90483b2dfc0a",
+      "nombre": "commercial",
+      "precio": 920.9562408110468
+   },
+   {
+      "id": "2186729e-0bc6-4128-8533-5ce9ba1ffd13",
+      "nombre": "important",
+      "precio": 844.7694632578916
+   },
+   {
+      "id": "ab653c9d-40ea-45f1-9407-6a93e8e0ed47",
+      "nombre": "natural",
+      "precio": 161.98463074672375
+   },
+   {
+      "id": "01ae4e2d-fed8-4399-befd-9fc7d5f88204",
+      "nombre": "machine",
+      "precio": 240.71823170759376
+   },
+   {
+      "id": "f542081b-5bb1-4297-907d-ed40c58b9866",
+      "nombre": "although",
+      "precio": 783.5161408561847
+   },
+   {
+      "id": "a2b982f0-63eb-43bc-84c7-22ccd71a7f48",
+      "nombre": "me",
+      "precio": 745.6985345651098
+   },
+   {
+      "id": "d20a9f04-b2fe-4482-bc3d-b50bf473131b",
+      "nombre": "your",
+      "precio": 391.5192098022271
+   },
+   {
+      "id": "900773e1-5e54-4298-b414-f1c1288c415b",
+      "nombre": "adult",
+      "precio": 562.4018046427017
+   },
+   {
+      "id": "7456a50f-0113-4212-ae06-fa87b5135418",
+      "nombre": "growth",
+      "precio": 492.8900330762585
+   },
+   {
+      "id": "64d623ba-162e-407a-958d-f9fcea6710a2",
+      "nombre": "trip",
+      "precio": 752.4805941876017
+   },
+   {
+      "id": "66a93842-73d3-4151-95d4-188aff1b6ff2",
+      "nombre": "by",
+      "precio": 582.0183993885563
+   },
+   {
+      "id": "7949ee71-ef5d-4176-adb4-7ecd337f2e6b",
+      "nombre": "if",
+      "precio": 305.8853783040123
+   },
+   {
+      "id": "82887b0c-d66b-47d5-b66c-0be6097bc5c7",
+      "nombre": "election",
+      "precio": 508.2472110840749
+   },
+   {
+      "id": "d842f1f3-b2aa-4d28-a20d-225188c590bd",
+      "nombre": "thank",
+      "precio": 71.47279962370622
+   },
+   {
+      "id": "74675c86-93e2-46ef-a346-2d71f8911056",
+      "nombre": "simply",
+      "precio": 813.1761089664993
+   },
+   {
+      "id": "fec7dc92-1de3-47cc-a1c9-29e34ba5a610",
+      "nombre": "good",
+      "precio": 584.1476323856035
+   },
+   {
+      "id": "3fbbf19f-8458-434b-b1e2-d52e40a2dc75",
+      "nombre": "medical",
+      "precio": 828.3368208144446
+   }
+]
